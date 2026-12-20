@@ -1,5 +1,6 @@
 # These addresses are excepted from automated bot deny lists, and the
-# router will always pass tcp ssh traffic from them to any address.
+# router will always pass ssh/http/https and ping from them (sietchtabr:
+# to any address; blueant: to itself).
 # See ../openbsd-skel/{README.md,pf.scannerbots} for details.
 # lans
 192.168.223.0/24
