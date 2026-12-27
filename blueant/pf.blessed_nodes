@@ -19,6 +19,9 @@
 50.170.228.138        # copper ipv4
 2001:0559:e000::0332  # copper ipv6
 
+70.105.27.2     # mom's public ip
+192.80.155.217  # michener public ip
+
 # unconfigured local addresses
 169.254.87.0/24
 # multicast
